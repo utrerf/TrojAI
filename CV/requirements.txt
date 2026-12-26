@@ -6,7 +6,7 @@ torchvision
 robustness
 joblib
 chop
-lightgbm==3.0.0rc1
+lightgbm==4.7.0
 easydict
 dill
 tables
